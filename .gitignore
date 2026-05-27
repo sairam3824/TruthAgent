@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+backend/.env
+backend/.env.local
+backend/data/benchmark_history.json
+backend/data/benchmark_runs/
+
+# Node
+node_modules/
+.next/
+frontend/.env.local
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
