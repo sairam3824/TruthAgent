@@ -1,0 +1,10 @@
+[
+  {"model_key":"claude-sonnet-4","model_name":"Claude Sonnet 4","hallucination_rate":0.09,"verified_rate":0.78,"avg_latency_ms":1960,"strongest_domains":["LEGAL","HISTORICAL","MEDICAL"],"weakest_domains":["CURRENT_EVENTS","SCIENTIFIC"]},
+  {"model_key":"gpt-4.1","model_name":"GPT-4.1","hallucination_rate":0.1,"verified_rate":0.76,"avg_latency_ms":1885,"strongest_domains":["CODING","LEGAL","SCIENTIFIC"],"weakest_domains":["CURRENT_EVENTS","HISTORICAL"]},
+  {"model_key":"gemini-2.5-pro","model_name":"Gemini 2.5 Pro","hallucination_rate":0.11,"verified_rate":0.74,"avg_latency_ms":1710,"strongest_domains":["SCIENTIFIC","CURRENT_EVENTS","HISTORICAL"],"weakest_domains":["LEGAL","CODING"]},
+  {"model_key":"gpt-4o","model_name":"GPT-4o","hallucination_rate":0.12,"verified_rate":0.72,"avg_latency_ms":1820,"strongest_domains":["CODING","HISTORICAL","LEGAL"],"weakest_domains":["CURRENT_EVENTS","MEDICAL"]},
+  {"model_key":"claude-3.7-sonnet","model_name":"Claude 3.7 Sonnet","hallucination_rate":0.13,"verified_rate":0.71,"avg_latency_ms":2015,"strongest_domains":["LEGAL","MEDICAL","CURRENT_EVENTS"],"weakest_domains":["SCIENTIFIC","CODING"]},
+  {"model_key":"gemini-2.5-flash","model_name":"Gemini 2.5 Flash","hallucination_rate":0.16,"verified_rate":0.68,"avg_latency_ms":1180,"strongest_domains":["CURRENT_EVENTS","SCIENTIFIC"],"weakest_domains":["LEGAL","MEDICAL"]},
+  {"model_key":"deepseek-r1","model_name":"DeepSeek R1","hallucination_rate":0.18,"verified_rate":0.64,"avg_latency_ms":1320,"strongest_domains":["CODING","SCIENTIFIC","HISTORICAL"],"weakest_domains":["CURRENT_EVENTS","MEDICAL"]},
+  {"model_key":"llama-3.3","model_name":"Llama 3.3","hallucination_rate":0.22,"verified_rate":0.58,"avg_latency_ms":890,"strongest_domains":["CODING","HISTORICAL"],"weakest_domains":["LEGAL","MEDICAL","CURRENT_EVENTS"]}
+]
